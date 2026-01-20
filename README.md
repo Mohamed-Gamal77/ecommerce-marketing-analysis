@@ -39,4 +39,28 @@ The sharp decline observed in December 2024 is attributed to incomplete data cov
 - Increase advertising investment in high-ROAS categories such as Books and Clothing.
 - Optimize advertising strategies for Electronics to improve return efficiency.
 - Scale successful campaigns across regions, particularly in Asia.
+
 - Conduct A/B testing in Europe to leverage lower CPC and improve ROAS.
+
+- ###  Overall Business Performance
+The business generated a total revenue of **$55.31M** with an advertising spend of **$11.05M**, resulting in an average **ROAS of 5.01**.  
+This indicates a strong marketing efficiency, where every $1 spent on ads returns approximately $5 in revenue.
+
+###  ROAS by Product Category
+Books and Clothing achieved the highest ROAS values (above 5), indicating superior advertising efficiency.  
+In contrast, Electronics showed a lower ROAS, suggesting higher acquisition costs or lower conversion efficiency.
+
+###  Revenue by Category
+Revenue is relatively evenly distributed across all product categories, with each category contributing around 19–21% of total revenue.  
+This diversification reduces dependency on a single product line and improves overall business stability.
+
+###  Revenue by Region
+Asia generated the highest revenue (~$18.5M), closely followed by North America and Europe.  
+This highlights strong global demand and suggests opportunities for region-specific marketing optimization rather than focusing on a single market.
+
+###  Monthly Revenue Trend
+Monthly revenue remained relatively stable throughout the year, averaging between $4M–$4.8M.  
+A noticeable decline in the final month suggests possible data incompleteness or seasonal effects, which should be further investigated.
+
+###  Strategic Insight
+While high-revenue categories drive overall sales, high-ROAS categories such as Books and Clothing present an opportunity to maximize profitability by reallocating marketing budgets toward more efficient segments.
