@@ -64,3 +64,15 @@ A noticeable decline in the final month suggests possible data incompleteness or
 
 ###  Strategic Insight
 While high-revenue categories drive overall sales, high-ROAS categories such as Books and Clothing present an opportunity to maximize profitability by reallocating marketing budgets toward more efficient segments.
+
+## 💼 Business Recommendations
+
+- **Reallocate marketing budget toward high-ROAS categories** such as Books and Clothing to maximize return on ad spend while maintaining stable revenue growth.
+
+- **Optimize Electronics marketing campaigns** by reviewing targeting, creatives, or pricing strategies to improve conversion efficiency and reduce acquisition costs.
+
+- **Apply region-specific marketing strategies**, as revenue performance is strong across all regions, allowing tailored campaigns to further optimize ROAS by market.
+
+- **Investigate the revenue decline in the final month** to determine whether it is caused by seasonal effects or incomplete data before making budget adjustments.
+
+- **Leverage Power BI dashboards for ongoing monitoring**, enabling stakeholders to track KPIs and trends dynamically for faster data-driven decisions.
