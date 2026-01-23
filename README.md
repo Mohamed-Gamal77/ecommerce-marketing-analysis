@@ -21,7 +21,7 @@ The objective is to evaluate marketing efficiency, identify high-performing segm
 - Clicks
 - Impressions
 
-### Performance by Category
+### Marketing Performance by Product Category
 Revenue is relatively evenly distributed across all product categories, indicating a diversified sales portfolio.
 Books and Clothing achieved the highest marketing efficiency, with average ROAS values of 14.6 and 14.1 respectively.
 Electronics, while generating the highest revenue, showed the lowest ROAS, suggesting opportunities for advertising optimization.
@@ -76,3 +76,18 @@ While high-revenue categories drive overall sales, high-ROAS categories such as 
 - **Investigate the revenue decline in the final month** to determine whether it is caused by seasonal effects or incomplete data before making budget adjustments.
 
 - **Leverage Power BI dashboards for ongoing monitoring**, enabling stakeholders to track KPIs and trends dynamically for faster data-driven decisions.
+
+## Customer Analysis Extension
+In addition to marketing performance, a customer-level analysis was conducted using RFM methodology
+to better understand customer behavior and support long-term revenue growth strategies.
+
+## Customer Segmentation Insights (RFM Analysis)
+
+- **Champions (348 customers)** generate the highest revenue with an average spend of 11,221 and very recent activity.
+- **Loyal Customers (791 customers)** show consistent purchasing behavior and represent a strong opportunity for upselling.
+- **Can't Lose Them (168 customers)** have high monetary value but low recent activity, making them critical targets for re-engagement campaigns.
+- **At Risk (275 customers)** were previously active but are now disengaging.
+- **Potential Loyalists (319 customers)** are recent customers with growth potential.
+- **Others (2,437 customers)** contribute lower value and should be targeted with low-cost marketing strategies.
+
+This segmentation helps prioritize marketing actions and maximize customer lifetime value.
